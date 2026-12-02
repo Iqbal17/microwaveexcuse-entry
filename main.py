@@ -22,6 +22,15 @@ Candidates weighed:
    human excuse transplanted onto an appliance, and "Sorry," softens
    the deadpan; the line may land harder without the apology.
 
+Pass 2 revision (applied below): cut "Sorry," and "called in sick"
+entirely — the deadpan lands harder when the microwave states the
+fault flatly ("My magnetron quit") instead of apologising for it.
+Kept the magnetron/turntable contrast and the "went round in
+circles" double meaning, which was the strongest image in v1.
+Also considered "so your soup gets a scenic tour instead of a tan"
+as the ending, but "went round in circles" names the cold, pointless
+result directly, which serves criterion 1 better.
+
 2. "I'm not broken, I'm just giving your soup a scenic tour of the
    inside of me."
    REJECTED. The "scenic tour" twist is fun, but it never says the food
@@ -53,8 +62,8 @@ if needed.
 import os
 
 EXCUSE = (
-    "Sorry, my magnetron called in sick, but the turntable never misses "
-    "a shift \u2014 your dinner just went round in circles."
+    "My magnetron quit, but the turntable never misses a shift "
+    "\u2014 your dinner just went round in circles."
 )
 
 
